@@ -6,7 +6,7 @@ Welcome to my GitHub profile! 🚀
 
 I'm a Computer Science & Engineering student at United International University, beginning my journey in programming and technology.
 
-- 🎓 Studying Computer Science & Engineering at UIU.
+- 🎓 Studying Computer Science & Engineering at United International University (UIU).
 - 💻 Currently learning C Programming.
 - 🌱 Building strong programming fundamentals from scratch.
 - 🧠 Interested in Artificial Intelligence, Machine Learning, and Robotics.
