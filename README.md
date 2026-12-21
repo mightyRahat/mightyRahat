@@ -31,7 +31,7 @@ I'm a Computer Science & Engineering student at United International University,
 ---
 ### 📫 Connect With Me
 
-Email: rahatme279@gmail.com
+Email: rahatme279@gmail.com </a>
   <a href="https://github.com/mightyRahat">
     <img src="https://img.shields.io/badge/GitHub-mightyRahat-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
